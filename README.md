@@ -1,6 +1,6 @@
 # Projeto Chalé Hotel
 
-Página institucional estática de um hotel fictício, "Chalé Hotel", feita com HTML e CSS. É um exercício de layout: estrutura com topo, menu, área principal, área lateral e rodapé.
+Página institucional estática do "Chalé Hotel" (nome usado no site), feita com HTML e CSS. É um exercício de layout: estrutura com topo, menu, área principal, área lateral e rodapé.
 
 ## O que a página contém
 
